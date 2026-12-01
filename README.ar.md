@@ -102,7 +102,7 @@
 </div>
 
 <!--QUOTE:START-->
-> _Any fool can write code a computer can understand._ — **Martin Fowler**
+> _Programs must be written for people to read._ — **Harold Abelson**
 <!--QUOTE:END-->
 
 <div dir="rtl">
@@ -120,7 +120,7 @@
 <br/>
 
 <!--STAMP:START-->
-<sub>Auto-updated 2026-11-30</sub>
+<sub>Auto-updated 2026-12-01</sub>
 <!--STAMP:END-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=100&section=footer" width="100%"/>
