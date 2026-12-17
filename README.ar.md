@@ -32,7 +32,7 @@
 | Project | Last commit | When |
 |:--|:--|:--|
 | [**english-app**](https://github.com/l7v0l/english-app) | Add English learning site: words, 1000-word packs, stories, library | 1mo ago |
-| [**Assistix**](https://github.com/l7v0l/Assistix) | Add Render free-tier deployment (Dockerfile, render.yaml, health check) | 1mo ago |
+| [**Assistix**](https://github.com/l7v0l/Assistix) | Add Render free-tier deployment (Dockerfile, render.yaml, health check) | 2mo ago |
 | [**lumen-vault**](https://github.com/l7v0l/lumen-vault) | README: Android download | 2mo ago |
 | [**drift-browser**](https://github.com/l7v0l/drift-browser) | docs: add issue templates | 2mo ago |
 <!--NOW:END-->
@@ -102,7 +102,7 @@
 </div>
 
 <!--QUOTE:START-->
-> _Any fool can write code a computer can understand._ — **Martin Fowler**
+> _Programs must be written for people to read._ — **Harold Abelson**
 <!--QUOTE:END-->
 
 <div dir="rtl">
@@ -120,7 +120,7 @@
 <br/>
 
 <!--STAMP:START-->
-<sub>Auto-updated 2026-12-16</sub>
+<sub>Auto-updated 2026-12-17</sub>
 <!--STAMP:END-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=100&section=footer" width="100%"/>
